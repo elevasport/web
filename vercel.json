@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/canchas", "destination": "/canchas/index.html" }
+  ]
+}
