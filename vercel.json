@@ -1,5 +1,10 @@
 {
   "rewrites": [
-    { "source": "/canchas", "destination": "/canchas/index.html" }
+    { "source": "/canchas", "destination": "/canchas/index.html" },
+    { "source": "/reclamaciones", "destination": "/reclamaciones/index.html" },
+    { "source": "/terminos", "destination": "https://portal.elevasport.pe/terminos" },
+    { "source": "/privacidad", "destination": "https://portal.elevasport.pe/privacidad" },
+    { "source": "/reglamento", "destination": "https://portal.elevasport.pe/reglamento" },
+    { "source": "/legal/:path*", "destination": "https://portal.elevasport.pe/legal/:path*" }
   ]
 }
