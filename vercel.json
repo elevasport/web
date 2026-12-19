@@ -1,6 +1,9 @@
 {
+  "redirects": [
+    { "source": "/canchas", "destination": "https://portal.elevasport.pe/canchas", "permanent": false },
+    { "source": "/canchas/index.html", "destination": "https://portal.elevasport.pe/canchas", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/canchas", "destination": "/canchas/index.html" },
     { "source": "/reclamaciones", "destination": "/reclamaciones/index.html" },
     { "source": "/terminos", "destination": "/documentos/reservas-1.0.0/terminos.html" },
     { "source": "/privacidad", "destination": "/documentos/reservas-1.0.0/privacidad.html" },
